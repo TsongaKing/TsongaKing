@@ -66,8 +66,12 @@ Python MCP (Model Context Protocol) server that lets Claude AI run 7 security to
 Deployed and configured NGINX on an Azure virtual machine to serve a web page over a public IP, documented step by step with the problems I hit along the way.
 `Azure` `NGINX` `Linux`
 
+**[FastAPI Book API with CI](https://github.com/TsongaKing/fastapi-book-project)**
+REST API built from the HNG DevOps template, containerised with Docker Compose behind an NGINX reverse proxy. I fixed a startup crash, double-prefixed routes and a database that reset on every request, then wired up a GitHub Actions pipeline that runs the pytest suite on every push.
+`Python` `FastAPI` `Docker` `NGINX` `pytest` `GitHub Actions`
+
 **[Number Classification API](https://github.com/TsongaKing/Number-Classification-API)**
-Java Spring Boot REST API deployed to Azure Web App through an automated GitHub Actions build-and-deploy pipeline.
+Java Spring Boot REST API deployed to Azure App Service (Web App) through an automated GitHub Actions build-and-deploy pipeline.
 `Java` `Spring Boot` `Azure` `GitHub Actions`
 
 ### Networking
